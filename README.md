@@ -1,10 +1,10 @@
-# White Opal – Landing Page Optimization Analysis
+# White Opal - Landing Page Optimization Analysis
 
 ## Scenario
 
 White Opal is a jewelry retailer with over 300 brick-and-mortar stores and an active e-commerce website.  
 
-As one of the company’s e-commerce specialists, I have been asked to analyze how customers are interacting with our website and suggest ways to optimize performance.  
+As one of the company’s e - commerce specialists, I have been asked to analyze how customers are interacting with our website and suggest ways to optimize performance.  
 
 As part of my analysis, I will recommend improvements to one of the landing pages customers arrive at when they click on an ad.  
 
